@@ -1,4 +1,4 @@
-FROM certbot/dns-cloudflare:v3.2.0
+FROM certbot/dns-cloudflare:v5.12.1
 
 RUN apk add tzdata dcron mosquitto-clients --no-cache
 
